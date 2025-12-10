@@ -1,0 +1,93 @@
+/* --- Start - index --- */
+
+@font-face {
+    font-family: Sab;
+    src: url(Aerosoldier_PERSONAL_USE_ONLY.otf);
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    color: crimson;
+    font-size: 75px;
+    font-family: Sab;
+}
+
+h2 {
+    color: crimson;
+    font-family: Sab;
+    font-size: 50px;
+}
+
+h3 {
+    color: crimson;
+    font-family: Sab;
+    font-size: 50px;
+    margin-left: -50px;    
+}
+
+.text {
+    display: flex;
+    flex-direction: row;
+    gap: 400px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -125px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    max-width: 1100px;
+    padding: 40px;
+    margin: 20px auto;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+
+.box {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0;
+    border-radius: 15px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(220, 20, 60, 0.3);
+}
+
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(220, 20, 60, 0.8), 0 0 40px rgba(220, 20, 60, 0.5);
+}
+
+.Image-box {
+    height: 300px;
+    border-radius: 10px;
+    border: 5px solid crimson;
+}
+
+/* --- End - Index --- */
+
+/* --- Start - Unreleased --- */
+a {
+    color: crimson;
+    font-size: 35px;
+}
+
+
+/* --- End - Unreleased --- */
+
+/* --- Start - Released --- */
+
+/* --- End - Released --- */
